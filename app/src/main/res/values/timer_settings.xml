@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    FOCUS TIMER DEFAULTS - safe to edit!
+    These are the starting values the timer uses the first time the app runs.
+    Use whole numbers only (no decimals, no words).
+-->
+<resources>
+    <!-- Minutes in one focus session (allowed: 5 to 90) -->
+    <integer name="default_focus_minutes">25</integer>
+    <!-- Minutes in a short break (allowed: 1 to 30) -->
+    <integer name="default_short_break_minutes">5</integer>
+    <!-- Minutes in a long break (allowed: 5 to 60) -->
+    <integer name="default_long_break_minutes">15</integer>
+    <!-- After this many focus sessions you get a long break (allowed: 2 to 8) -->
+    <integer name="sessions_before_long_break">4</integer>
+    <!-- How many focus sessions you aim for each day (allowed: 1 to 20) -->
+    <integer name="daily_session_goal">6</integer>
+</resources>

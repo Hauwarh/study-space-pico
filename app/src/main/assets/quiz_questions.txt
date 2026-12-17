@@ -1,0 +1,12 @@
+# QUIZ QUESTIONS - used by the AI Tutor "Quiz me" button when there is no internet or API key.
+# Safe to edit! One question per line, written as:   question | answer
+# The | (vertical bar) separates the question from the answer.
+# Lines starting with # are ignored.
+What does CPU stand for? | Central Processing Unit
+What is 12 x 12? | 144
+What gas do plants take in for photosynthesis? | Carbon dioxide
+In Python, what does len("study") return? | 5
+What is the capital of Nigeria? | Abuja
+What is the boiling point of water at sea level in Celsius? | 100 degrees Celsius
+In machine learning, what is training data used for? | To teach the model patterns before it is tested on new data
+What is the chemical symbol for sodium? | Na

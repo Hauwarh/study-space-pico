@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    STUDY SPACE COLOURS - safe to edit!
+    Each colour is a hex code in the form #AARRGGBB:
+      AA = transparency (FF = solid), RR = red, GG = green, BB = blue.
+    Example: #FF7C4DFF is a solid purple. Find codes at https://htmlcolorcodes.com
+    Only change the part between > and <. Keep the # and exactly 8 characters.
+-->
+<resources>
+    <!-- Panel titles, progress and highlights -->
+    <color name="study_accent">#FF7C9CFF</color>
+    <!-- Secondary highlight (selected note, tutor name) -->
+    <color name="study_accent_soft">#FFB8C7FF</color>
+    <!-- Shown when a focus session finishes -->
+    <color name="study_success">#FF5FD38D</color>
+    <!-- Warnings, e.g. "no API key" -->
+    <color name="study_warning">#FFFFC857</color>
+    <!-- Error messages -->
+    <color name="study_error">#FFFF6B6B</color>
+    <!-- Your own messages in the tutor chat -->
+    <color name="study_user_message">#FFE0E6FF</color>
+    <!-- The tutor's messages in the chat -->
+    <color name="study_tutor_message">#FFFFFFFF</color>
+</resources>

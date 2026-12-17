@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    STUDY SPACE TEXTS - safe to edit!
+    Change only the words between > and <.
+    IMPORTANT: an apostrophe must be written as \' (for example: Let\'s study).
+    Do not use the characters & or < in a text.
+-->
+<resources>
+    <!-- Notes panel -->
+    <string name="notes_title">Notes</string>
+    <string name="notes_subtitle">Jot things down. Saved automatically.</string>
+    <string name="notes_placeholder">Start typing your notes...</string>
+    <string name="notes_new_title">Untitled note</string>
+
+    <!-- Focus Timer panel -->
+    <string name="timer_title">Focus Timer</string>
+    <string name="timer_done_focus">Great work! Time for a break.</string>
+    <string name="timer_done_break">Break over. Ready to focus again?</string>
+    <string name="tip_heading">Study tip</string>
+
+    <!-- AI Tutor panel -->
+    <string name="tutor_title">AI Tutor</string>
+    <string name="tutor_subtitle">Ask anything you are studying.</string>
+    <string name="tutor_welcome">Hi! I am your study tutor. Ask me a question, or tap a button below.</string>
+    <string name="tutor_input_placeholder">Type your question...</string>
+    <string name="tutor_thinking">Thinking...</string>
+</resources>

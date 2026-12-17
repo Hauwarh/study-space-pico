@@ -10,6 +10,8 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.res.stringResource
+import com.hauwarh.studyspace.R
 import androidx.compose.ui.unit.dp
 import com.pico.spatial.ui.design.PicoTheme
 import com.pico.spatial.ui.design.Text
@@ -26,8 +28,8 @@ fun NotesPanel() {
     var notes by remember { mutableStateOf(prefs.getString(KEY_NOTES, "") ?: "") }
 
     PanelFrame(
-        title = "Notes",
-        subtitle = "Jot things down. Saved automatically.",
+        title = stringResource(R.string.notes_title),
+        subtitle = stringResource(R.string.notes_subtitle),
         size = NotesPanelSize,
     ) {
         TextArea(
@@ -39,7 +41,7 @@ fun NotesPanel() {
             modifier = Modifier.fillMaxWidth().height(480.dp),
             placeholder = {
                 Text(
-                    text = "Start typing your notes...",
+                    text = stringResource(R.string.notes_placeholder),
                     color = PicoTheme.colorScheme.labelPrimary,
                 )
             },

@@ -1,11 +1,13 @@
 package com.hauwarh.studyspace.content
 
+import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.ColumnScope
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
@@ -18,7 +20,10 @@ import com.pico.spatial.ui.design.Text
 import com.pico.spatial.ui.foundation.material.backgroundMaterial
 import com.pico.spatial.ui.platform.Material
 
-/** Shared look for every floating panel: rounded glass background, title and optional subtitle. */
+/**
+ * Shared look for every floating panel: rounded glass background, an accent bar, a title in the
+ * accent colour and an optional subtitle. Colours come from res/values/study_colors.xml.
+ */
 @Composable
 fun PanelFrame(
     title: String,
@@ -34,15 +39,23 @@ fun PanelFrame(
                 .backgroundMaterial(true, Material.Regular)
                 .padding(28.dp),
     ) {
+        Spacer(
+            Modifier
+                .width(56.dp)
+                .height(6.dp)
+                .clip(RoundedCornerShape(3.dp))
+                .background(StudyColors.accent),
+        )
+        Spacer(Modifier.height(10.dp))
         Text(
             text = title,
-            color = PicoTheme.colorScheme.labelPrimary,
+            color = StudyColors.accent,
             style = PicoTheme.typography.titleLarge.copy(fontSize = 34.sp),
         )
         if (subtitle != null) {
             Text(
                 text = subtitle,
-                color = PicoTheme.colorScheme.labelPrimary,
+                color = PicoTheme.colorScheme.labelSecondary,
                 style = PicoTheme.typography.bodyLarge,
             )
         }
@@ -52,6 +65,6 @@ fun PanelFrame(
 }
 
 // Panel sizes in dp (used by StudyRoomStage to size the attachment panels).
-val NotesPanelSize = DpSize(560.dp, 680.dp)
-val TimerPanelSize = DpSize(520.dp, 560.dp)
-val TutorPanelSize = DpSize(560.dp, 680.dp)
+val NotesPanelSize = DpSize(600.dp, 760.dp)
+val TimerPanelSize = DpSize(560.dp, 720.dp)
+val TutorPanelSize = DpSize(600.dp, 760.dp)

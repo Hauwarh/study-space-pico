@@ -14,7 +14,9 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.style.TextAlign
+import com.hauwarh.studyspace.R
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.pico.spatial.ui.design.Button
@@ -65,7 +67,7 @@ fun FocusTimerPanel() {
     val seconds = remaining % 60
 
     PanelFrame(
-        title = "Focus Timer",
+        title = stringResource(R.string.timer_title),
         subtitle = mode.label,
         size = TimerPanelSize,
     ) {
