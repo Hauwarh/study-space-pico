@@ -4,6 +4,8 @@
 
     <!-- Needed by the AI Tutor panel to reach the Gemini API -->
     <uses-permission android:name="android.permission.INTERNET" />
+    <!-- Lets the Focus Timer vibrate when a session ends -->
+    <uses-permission android:name="android.permission.VIBRATE" />
 
         <application
         android:name=".platform.SpatialApplication"
