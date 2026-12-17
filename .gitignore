@@ -1,0 +1,40 @@
+# Gradle files
+.gradle/
+build/
+.kotlin/
+
+# Local configuration file (SDK path, API keys, etc.) - never commit
+local.properties
+secrets.properties
+*.env
+.env
+
+# Log/OS Files
+*.log
+.DS_Store
+
+# Android Studio generated files and folders
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+output.json
+
+# IntelliJ
+*.iml
+.idea/
+misc.xml
+deploymentTargetDropDown.xml
+render.experimental.xml
+
+# Keystore files
+*.jks
+*.keystore
+keystore.properties
+
+# Google Services (e.g. APIs or Firebase)
+google-services.json
+
+# Android Profiling
+*.hprof
